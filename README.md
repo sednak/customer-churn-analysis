@@ -75,11 +75,16 @@ This project uses Python-based data analysis and visualization to understand cus
 ## Exploratory Data Analysis & Visualizations
 
 
-## Data Visualizations
+
 
 ![chart1](Screenshot%202026-12-05%20182701.png)
+
 ![chart2](Screenshot%202026-12-05%20182822.png)
+
 ![chart3](Screenshot%202026-12-05%20182852.png)
+
 ![chart4](Screenshot%202026-12-05%20183022.png)
+
 ![chart5](Screenshot%202026-12-05%20183041.png)
+
 ![chart6](Screenshot%202026-12-05%20183102.png)
