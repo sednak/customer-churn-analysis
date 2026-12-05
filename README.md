@@ -74,20 +74,10 @@ This project uses Python-based data analysis and visualization to understand cus
 
 ## Exploratory Data Analysis & Visualizations
 
-### 1. Chart 1 Title
-![Graph 1](images/graph1.png)
 
-### 2. Chart 2 Title
-![Graph 2](images/graph2.png)
-
-### 3. Chart 3 Title
-![Graph 3](images/graph3.png)
-
-### 4. Chart 4 Title
-![Graph 4](images/graph4.png)
-
-### 5. Chart 5 Title
-![Graph 5](images/graph5.png)
-
-### 6. Chart 6 Title
-![Graph 6](images/graph6.png)
+copy "Screenshot 2026-12-05 182701.png" images\chart1.png
+copy "Screenshot 2026-12-05 182822.png" images\chart2.png
+copy "Screenshot 2026-12-05 182852.png" images\chart3.png
+copy "Screenshot 2026-12-05 183032.png" images\chart4.png
+copy "Screenshot 2026-12-05 183041.png" images\chart5.png
+copy "Screenshot 2026-12-05 183102.png" images\chart6.png
