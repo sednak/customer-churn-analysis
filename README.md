@@ -72,8 +72,22 @@ The dataset contains customer information such as:
 
 This project uses Python-based data analysis and visualization to understand customer churn patterns. By examining subscription details, customer engagement and behavioral trends, businesses can identify groups with higher cancellation tendencies and develop effective strategies to improve customer satisfaction and retention.
 
-## 10. Project Files
+## Exploratory Data Analysis & Visualizations
 
-- `Customer_Churn_Analysis.ipynb` – Complete Python implementation and analysis.
-- `WA_Fn-UseC_-Telco-Customer-Churn.csv` – Customer churn dataset.
-- `README.md` – Project documentation.
+### 1. Chart 1 Title
+![Graph 1](images/graph1.png)
+
+### 2. Chart 2 Title
+![Graph 2](images/graph2.png)
+
+### 3. Chart 3 Title
+![Graph 3](images/graph3.png)
+
+### 4. Chart 4 Title
+![Graph 4](images/graph4.png)
+
+### 5. Chart 5 Title
+![Graph 5](images/graph5.png)
+
+### 6. Chart 6 Title
+![Graph 6](images/graph6.png)
