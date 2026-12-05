@@ -83,5 +83,6 @@ copy "Screenshot 2026-12-05 183032.png" images\chart4.png
 copy "Screenshot 2026-12-05 183041.png" images\chart5.png
 copy "Screenshot 2026-12-05 183102.png" images\chart6.png
 git add images/
-git commit -m "Add chart images"
+git add README.md
+git commit -m "Add data visualizations to README"
 git push
