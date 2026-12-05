@@ -75,14 +75,11 @@ This project uses Python-based data analysis and visualization to understand cus
 ## Exploratory Data Analysis & Visualizations
 
 
-mkdir images
-copy "Screenshot 2026-12-05 182701.png" images\chart1.png
-copy "Screenshot 2026-12-05 182822.png" images\chart2.png
-copy "Screenshot 2026-12-05 182852.png" images\chart3.png
-copy "Screenshot 2026-12-05 183032.png" images\chart4.png
-copy "Screenshot 2026-12-05 183041.png" images\chart5.png
-copy "Screenshot 2026-12-05 183102.png" images\chart6.png
-git add images/
-git add README.md
-git commit -m "Add data visualizations to README"
-git push
+## Data Visualizations
+
+![chart1](Screenshot%202026-12-05%20182701.png)
+![chart2](Screenshot%202026-12-05%20182822.png)
+![chart3](Screenshot%202026-12-05%20182852.png)
+![chart4](Screenshot%202026-12-05%20183022.png)
+![chart5](Screenshot%202026-12-05%20183041.png)
+![chart6](Screenshot%202026-12-05%20183102.png)
